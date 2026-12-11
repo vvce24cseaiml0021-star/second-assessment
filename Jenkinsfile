@@ -55,7 +55,7 @@ pipeline {
                 withCredentials([
                     string(
                         credentialsId: 'sonar-token',
-                        variable: 'SONAR_TOKEN'
+                        variable: 'second-assessment'
                     )
                 ]) {
                     bat '''
